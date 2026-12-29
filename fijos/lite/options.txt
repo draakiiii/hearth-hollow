@@ -1,0 +1,9 @@
+version:3955
+lang:es_es
+renderDistance:8
+particles:1
+entityShadows:false
+simulationDistance:6
+onboardAccessibility:false
+resourcePacks:["vanilla","fabric","file/Stay_True_1.21.zip","file/Nobushleaves.zip","file/HH-1.21.1-resources.zip"]
+incompatibleResourcePacks:["file/Nobushleaves.zip"]

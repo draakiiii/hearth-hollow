@@ -1,0 +1,13 @@
+name = "Better Archeology"
+filename = "betterarcheology-fabric-1.21.1-1.3.9.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/zCh7omyG/versions/pmaDTnkB/betterarcheology-fabric-1.21.1-1.3.9.jar"
+hash-format = "sha512"
+hash = "69dba8c676860eb9071e45b99f7a99930690d1b225d7b48b3c38823d059e8b810a4a805b09868f67ffd4de8e7ca719223a074918f799ad330213797eb0ab79be"
+
+[update]
+[update.modrinth]
+mod-id = "zCh7omyG"
+version = "pmaDTnkB"

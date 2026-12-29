@@ -1,0 +1,13 @@
+name = "NexusLib"
+filename = "nexuslib-fabric-1.21.1-1.2.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/bgDhVmqz/versions/f01YTGnw/nexuslib-fabric-1.21.1-1.2.3.jar"
+hash-format = "sha512"
+hash = "860202965c0c56cba805ef41ed376b9abd7b1d31aa8f5e792ebf5ff543b15aff11e1f5ebfbda6c4d1d708ff2d54b6d01dbe07b514616ba3270b1080da93e4267"
+
+[update]
+[update.modrinth]
+mod-id = "bgDhVmqz"
+version = "f01YTGnw"

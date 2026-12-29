@@ -1,0 +1,13 @@
+name = "Via Romana"
+filename = "via_romana-3.0.2+1.21.1-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FVToiKwr/versions/Mqw7XBC8/via_romana-3.0.2%2B1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "0376c6315524c1102b59cfdd9c1b527cfb4d81e1831f1153ab56312abddd8d450d5c1f74b9b0263f5715182e7cafe4f86fd68fc2ed360f0e4b795dafc3c19a2d"
+
+[update]
+[update.modrinth]
+mod-id = "FVToiKwr"
+version = "Mqw7XBC8"

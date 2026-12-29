@@ -1,0 +1,13 @@
+name = "Modonomicon"
+filename = "modonomicon-1.21.1-fabric-1.124.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/692GClaE/versions/DuViSj8s/modonomicon-1.21.1-fabric-1.124.1.jar"
+hash-format = "sha512"
+hash = "297151aa9a3ef37ef5fffc165519aca118bac9b0faf9f62d19398f51e8d770fafcbb562f86cdb59de1f6724c165ef85eae7dc0e33d3de1d1a6e66066794852b8"
+
+[update]
+[update.modrinth]
+mod-id = "692GClaE"
+version = "DuViSj8s"

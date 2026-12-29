@@ -1,0 +1,12 @@
+name = "Hearth & Hollow Lite"
+version = "1.2.5"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "indice-lite-2d74f359a5cfb43b.toml"
+hash-format = "sha256"
+hash = "2d74f359a5cfb43bb7c2432c946d828fb81fbf38507ca844a66e14ac4323ad9d"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.1"

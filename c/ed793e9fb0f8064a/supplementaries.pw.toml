@@ -1,0 +1,13 @@
+name = "Supplementaries"
+filename = "supplementaries-1.21.1-4.1.9-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/fFEIiSDQ/versions/MOCFv9z0/supplementaries-1.21.1-4.1.9-fabric.jar"
+hash-format = "sha512"
+hash = "1d90450de4b3b54abef4eafcaec57b8b8c0a038ed8dee746db5c4dab445bc3604b334e12bebe5fab8114f10b6b9571fc468312bb57469774b8c01595a95004ac"
+
+[update]
+[update.modrinth]
+mod-id = "fFEIiSDQ"
+version = "MOCFv9z0"

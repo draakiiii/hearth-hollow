@@ -1,0 +1,13 @@
+name = "It Takes a Pillage Continuation"
+filename = "takesapillage-fabric-1.0.13+mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/QOJOg1gE/versions/m9OFjXXJ/takesapillage-fabric-1.0.13%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "c8b3021a059dcd35f09ee4b01167fd6a6ffa78bab9630762817a5933fd41cf0b991cf962db92dc5d81b707ce20fb2b67078407535d881b9205190694c69e4b33"
+
+[update]
+[update.modrinth]
+mod-id = "QOJOg1gE"
+version = "m9OFjXXJ"

@@ -1,0 +1,13 @@
+name = "Moonlight Lib"
+filename = "moonlight-1.21.1-3.9.9-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/twkfQtEc/versions/Jb5bFeeY/moonlight-1.21.1-3.9.9-fabric.jar"
+hash-format = "sha512"
+hash = "4988f97feeccb2bf5d057aa3e54cced7670e801e05a9e47c47f89171e28be16f50af6908612059b54c7cde09e6f406895fe8377b0b05277fc82b206fc6d8d720"
+
+[update]
+[update.modrinth]
+mod-id = "twkfQtEc"
+version = "Jb5bFeeY"

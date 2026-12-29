@@ -1,0 +1,13 @@
+name = "Clutter: Bestiary"
+filename = "clutterbestiary-1.2.3-fabric-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FkbDiLgR/versions/DAqTLC6F/clutterbestiary-1.2.3-fabric-1.21.1.jar"
+hash-format = "sha512"
+hash = "64799fc378c3f92f01e969980ffa3591a96f4c08606ff49e700b0b3848529d710fe9908016981a4b14b8b77fdd0efd9f4007b51519d6ecadf0288fcba86909e8"
+
+[update]
+[update.modrinth]
+mod-id = "FkbDiLgR"
+version = "DAqTLC6F"

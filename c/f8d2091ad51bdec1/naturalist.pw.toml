@@ -1,0 +1,13 @@
+name = "Naturalist"
+filename = "naturalist-2.1.1-fabric-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/F8BQNPWX/versions/69Miw1wJ/naturalist-2.1.1-fabric-1.21.1.jar"
+hash-format = "sha512"
+hash = "85edcb60eff1040a8da5a5e17e802a19db6e4c4c2c0b1c9cbe0291a106f5fb6612a05ae12250de25bc2bdcfc117fa9ead6f33a179ac84c87fa836a3fedbdd00b"
+
+[update]
+[update.modrinth]
+mod-id = "F8BQNPWX"
+version = "69Miw1wJ"

@@ -1,0 +1,13 @@
+name = "Icy's Better Horses"
+filename = "icys-better-horses-2.5.0-modrinth-fab-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/XlUm5I57/versions/A9znqw4B/icys-better-horses-2.5.0-modrinth-fab-1.21.1.jar"
+hash-format = "sha512"
+hash = "b2a30d23172a5c1cc16dd075257716a16056791f9a23427d81813335f4de481c3998133b7193abd3bcb70c2ddfb6423d8cbc4bec0e6cc4b098dbd358395cd2d1"
+
+[update]
+[update.modrinth]
+mod-id = "XlUm5I57"
+version = "A9znqw4B"

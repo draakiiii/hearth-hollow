@@ -1,0 +1,13 @@
+name = "Drink Beer Refill"
+filename = "drinkbeer-refill-1.21.1-fabric-1.4.3+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/RZwVw5iA/versions/NzvMCnpA/drinkbeer-refill-1.21.1-fabric-1.4.3%2Bfabric.jar"
+hash-format = "sha512"
+hash = "2795a814a0616c9b3bf3c53ceba57863ce3dfd3f784e95988601ad8b89b05471cc1c058c6d3e98cea9d31bcbba65d3ae54476c2bfa686ccf6945939c8ab5d911"
+
+[update]
+[update.modrinth]
+mod-id = "RZwVw5iA"
+version = "NzvMCnpA"

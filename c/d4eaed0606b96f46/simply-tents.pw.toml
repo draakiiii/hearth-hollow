@@ -1,0 +1,13 @@
+name = "Simply Tents"
+filename = "simplytents-6.5-1.21.1.fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/yWY7WWmg/versions/qkutRKDY/simplytents-6.5-1.21.1.fabric.jar"
+hash-format = "sha512"
+hash = "9b666fde02093e375188e54b70e35c624a2f454f809bc9d2ff6dc9042b93c2672c31cfcba16076d9341e376ca93b09fcae4ea598bcdc8cb22d51bf7c46c10cbc"
+
+[update]
+[update.modrinth]
+mod-id = "yWY7WWmg"
+version = "qkutRKDY"

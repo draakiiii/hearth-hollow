@@ -1,0 +1,35 @@
+Drink Beer Refill · 1.4.3+fabric
+https://modrinth.com/mod/drink-beer-refill/version/NzvMCnpA
+
+Icy's Better Horses · 2.5.0
+https://modrinth.com/mod/icys-better-horses/version/A9znqw4B
+
+Jade 🔍 · 15.11.1+fabric
+https://modrinth.com/mod/jade/version/UyQM9mfd
+
+Modonomicon · 1.21.1-1.124.1
+https://modrinth.com/mod/modonomicon/version/DuViSj8s
+
+Moonlight Lib · 1.21.1-3.9.9
+https://modrinth.com/mod/moonlight/version/Jb5bFeeY
+
+Polymorph · 1.2.0+1.21.1
+https://modrinth.com/mod/polymorph/version/ZPMmgVne
+
+Rustling Leaves · 2.9.4-fabric
+https://modrinth.com/mod/rustling-leaves/version/mw5D9Asf
+
+Simple Voice Chat · fabric-1.21.1-2.6.28
+https://modrinth.com/mod/simple-voice-chat/version/qhaeuCW2
+
+Simply Tents · 6.5-1.21.1.fabric
+https://modrinth.com/mod/simply-tents/version/qkutRKDY
+
+Supplementaries · 1.21.1-4.1.9
+https://modrinth.com/mod/supplementaries/version/MOCFv9z0
+
+Via Romana · 3.0.2+1.21.1-fabric
+https://modrinth.com/mod/via-romana/version/Mqw7XBC8
+
+HH Naturalist Pose Fix · 1.0.0
+Parche de cliente propio de Hearth & Hollow (MIT). Corrige el erizo en vertical de Naturalist 2.1.1.

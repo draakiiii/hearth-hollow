@@ -1,0 +1,40 @@
+Mods incluidos en Hearth & Hollow 1.2.2
+
+Xaero’s Minimap por Xaero96.
+https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap
+
+Xaero’s Minimap · fabric-1.21.1-26.6.0
+https://modrinth.com/mod/xaeros-minimap/version/W4dcLcUs
+
+LambDynamicLights · 4.8.12+1.21.1
+https://modrinth.com/mod/lambdynamiclights/version/bOIG2u1l
+
+You’re in Grave Danger · 2.4.18
+https://modrinth.com/mod/yigd/version/T3grMjgj
+
+Inventory Profiles Next · fabric-1.21.1-2.2.6
+https://modrinth.com/mod/inventory-profiles-next/version/h1db7jG7
+
+libIPN · fabric-1.21.1-6.6.3
+https://modrinth.com/mod/libipn/version/PSscYPRs
+
+Better Advancements · 0.4.3.21
+https://modrinth.com/mod/better-advancements/version/j80BmLRo
+
+EMI Loot · 0.7.10+1.21+fabric
+https://modrinth.com/mod/emi-loot/version/chrXGXQA
+
+EMI Loot 0.7.10 por fzzyhmstrs. Fuente oficial y licencia MIT:
+https://github.com/fzzyhmstrs/EMI_loot
+
+Variante de cliente de Hearth & Hollow. Si un dato opcional de botín no se puede leer porque falta su clave de registro, se conserva la vista del objeto base. El JAR de Crafty sigue siendo el oficial.
+
+
+Via Romana · 2.2.3+1.21.1-fabric
+https://modrinth.com/mod/via-romana/version/45x878IX
+
+MidnightLib · 1.10.1+1.21.1-fabric
+https://modrinth.com/mod/midnightlib/version/JMnltNRl
+
+Data Anchor · 2.0.0.18-fabric
+https://modrinth.com/mod/data-anchor/version/3Dc7hr5f

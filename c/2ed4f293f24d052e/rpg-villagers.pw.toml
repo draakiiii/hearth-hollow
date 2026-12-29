@@ -1,0 +1,13 @@
+name = "RPG Villagers"
+filename = "rpg_villagers-fabric-1.21.1-1.3.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZaLxlgmC/versions/7jy7qq3U/rpg_villagers-fabric-1.21.1-1.3.3.jar"
+hash-format = "sha512"
+hash = "bd3c69cbeb854a86bec9dc43f8572d9864fa4409f7285061aaedc2f3eb7d2a578850ba0c4884d8233324ac88b48bcbf8ea5a6cdcf2684dbada9a55bda09b41c5"
+
+[update]
+[update.modrinth]
+mod-id = "ZaLxlgmC"
+version = "7jy7qq3U"

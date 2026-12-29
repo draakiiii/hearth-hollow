@@ -1,0 +1,8 @@
+name = "Nobushleaves"
+filename = "Nobushleaves.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/6503/708/Nobushleaves.zip"
+hash-format = "sha256"
+hash = "a957b0ff9f5e679574a0c88a26a35f2dc3d20a2f524378f85c5159d18e7b7d8f"

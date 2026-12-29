@@ -1,0 +1,13 @@
+name = "Grounded"
+filename = "grounded-fabric-1.21.1-0.2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/65WUS6p6/versions/HqrNjeDH/grounded-fabric-1.21.1-0.2.0.jar"
+hash-format = "sha512"
+hash = "e34db9cf7d7e231b62542b2b3db1c32ff2786329f74c5807dd7b43960e84e708087fd6854860c7a5919b3180456091b88f0f5088cf02c20ae6f19f723d19551f"
+
+[update]
+[update.modrinth]
+mod-id = "65WUS6p6"
+version = "HqrNjeDH"

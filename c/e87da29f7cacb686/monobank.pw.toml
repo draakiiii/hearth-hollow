@@ -1,0 +1,13 @@
+name = "Monobank"
+filename = "monobank-fabric-1.21.1-1.2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/3bSjQuE3/versions/Dfv6krO0/monobank-fabric-1.21.1-1.2.0.jar"
+hash-format = "sha512"
+hash = "87568736aa44631d9e3c423f8ef357a87a1f74455062ac1e79944b6afb895abb92c9e0f6b0d6e01fc4e07220de2b78b80ea25e7316eae7fb341b020a0c34bd10"
+
+[update]
+[update.modrinth]
+mod-id = "3bSjQuE3"
+version = "Dfv6krO0"

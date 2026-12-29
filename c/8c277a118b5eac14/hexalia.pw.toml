@@ -1,0 +1,13 @@
+name = "Hexalia"
+filename = "hexalia-fabric-1.3.9.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/bkz5C0dQ/versions/7YCANuYC/hexalia-fabric-1.3.9.jar"
+hash-format = "sha512"
+hash = "8390bf30b46b812649f07c98586478e588f55ceeb5974b027eb09d98e0105e4f705f10902191cfdbb411947929111d949741cc3cac6680b4e86cf24dc715d108"
+
+[update]
+[update.modrinth]
+mod-id = "bkz5C0dQ"
+version = "7YCANuYC"

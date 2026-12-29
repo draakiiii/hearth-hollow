@@ -1,0 +1,13 @@
+name = "Immersive Aircraft"
+filename = "immersive_aircraft-fabric-1.8.0+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/x3HZvrj6/versions/6xBqF6L5/immersive_aircraft-fabric-1.8.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "9351c776c79cd80846374acac7e6cdde26846ae27ab55bde075069823ee1a0f66c3a38c22a3b7b42e0cab1eaeeae29e90bc29131e87ad1f3a9889518a5c4cdd3"
+
+[update]
+[update.modrinth]
+mod-id = "x3HZvrj6"
+version = "6xBqF6L5"

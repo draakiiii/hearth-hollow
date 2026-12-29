@@ -1,0 +1,13 @@
+name = "RPG Errands"
+filename = "rpg_errands-fabric-1.21.1-1.0.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/dyCvpPHH/versions/8mY8fTLB/rpg_errands-fabric-1.21.1-1.0.3.jar"
+hash-format = "sha512"
+hash = "ce2f072c70dfd967868b04fdf9833f37340d34f0bcaa8b5afedba1106720a9b4cf6b7107285ae53adb014b9eb7fe89230bc5de5aea4320efd6d472e209cb7529"
+
+[update]
+[update.modrinth]
+mod-id = "dyCvpPHH"
+version = "8mY8fTLB"

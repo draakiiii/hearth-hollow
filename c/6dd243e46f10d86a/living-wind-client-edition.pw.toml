@@ -1,0 +1,13 @@
+name = "Living Wind: Client Edition"
+filename = "LivingWind-ClientEdition-Fabric-1.21.1-v1.5.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/sphlKNbh/versions/vjOzD3oc/LivingWind-ClientEdition-Fabric-1.21.1-v1.5.1.jar"
+hash-format = "sha512"
+hash = "02ae54a3b306017fee7dffb4e1b0135b9b4eba5b311c2ccb493b6b10489dce6fb22b56d5390511ad09f48204821478d0b80749a677f222cd4cde5e6d2934608b"
+
+[update]
+[update.modrinth]
+mod-id = "sphlKNbh"
+version = "vjOzD3oc"

@@ -1,0 +1,13 @@
+name = "Data Anchor"
+filename = "Data_Anchor-fabric-1.21.1-2.0.0.18.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/z2XEADmE/versions/3Dc7hr5f/Data_Anchor-fabric-1.21.1-2.0.0.18.jar"
+hash-format = "sha512"
+hash = "1f7a94fa6fcd807356f10f57ae8e8dd37c125a816667b16d6efa278bd176ff5b05e461c3a77711da577f3e0ec36e84c558d34e75f7a052477e40ca0b32ab7279"
+
+[update]
+[update.modrinth]
+mod-id = "z2XEADmE"
+version = "3Dc7hr5f"

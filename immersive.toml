@@ -1,0 +1,12 @@
+name = "Hearth & Hollow Immersive"
+version = "1.2.5"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "indice-immersive-a4761791d36d5dc0.toml"
+hash-format = "sha256"
+hash = "a4761791d36d5dc0eb9b41fc8281ddc691db4f0fbbea6a883ed176eb7352fca6"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.1"

@@ -1,0 +1,14 @@
+{
+	"downloadEnabled": true,
+	"updatesOnStartup": true,
+	"showDescription": true,
+	"urlWhitelist": [
+		"https://www.youtube.com",
+		"https://youtube.com",
+		"https://m.youtube.com",
+		"https://music.youtube.com",
+		"https://youtu.be"
+	],
+	"audioBitrate": "MEDIUM",
+	"parameters": ""
+}

@@ -1,0 +1,13 @@
+name = "FindMe"
+filename = "findme-3.3.5-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rEuzehyH/versions/D1G0ddXI/findme-3.3.5-fabric.jar"
+hash-format = "sha512"
+hash = "dfc3670cc398cae47375cd2a22108e94faa4888f185ced3dd30f2c97ba9abed174b210e540d0bc0162d69230e6e41adb5594a98f8a9ab50679b9041344def5af"
+
+[update]
+[update.modrinth]
+mod-id = "rEuzehyH"
+version = "D1G0ddXI"

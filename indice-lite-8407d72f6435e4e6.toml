@@ -1,0 +1,691 @@
+hash-format = "sha256"
+
+[[files]]
+file = "c/328c86ff30c6c8f9/CREDITOS-1.2.3.txt"
+alias = "CREDITOS-1.2.3.txt"
+hash = "328c86ff30c6c8f9039f64676bfb33d27881157e8577653b7f6394c1ee64c97b"
+
+[[files]]
+file = "c/90eea9b3a6859f48/CREDITOS-1.2.4.txt"
+alias = "CREDITOS-1.2.4.txt"
+hash = "90eea9b3a6859f480004a0ea0ca91f546a5f130b509955b48182e865dde7f9ed"
+
+[[files]]
+file = "c/4f364f3457213bf5/CREDITOS-Hearth-Hollow.txt"
+alias = "CREDITOS-Hearth-Hollow.txt"
+hash = "4f364f3457213bf51f569f53c2b9c8c06a1d9d6abdb1416f0ab32ad6d1f6da1e"
+
+[[files]]
+file = "c/f558bd01f551f6b9/CREDITOS-QOL.txt"
+alias = "CREDITOS-QOL.txt"
+hash = "f558bd01f551f6b91a895d709e2c7cbfdad321d0e5e4aecc743bef930aea1895"
+
+[[files]]
+file = "c/3c579f8364891e1d/VinURLConfig.json5"
+alias = "config/VinURLConfig.json5"
+hash = "3c579f8364891e1d69f9d27cf0017e160d3027448c709c3db99004fe9ca9d91f"
+
+[[files]]
+file = "c/d813d06b613533a9/animalhusbandry.json"
+alias = "config/animalhusbandry.json"
+hash = "d813d06b613533a9f660f8eee1a51506016543cc8c96a8632252b2d14d96219f"
+
+[[files]]
+file = "c/78169be0d0a9d334/icys-better-horses.json"
+alias = "config/icys-better-horses.json"
+hash = "78169be0d0a9d334c454ba6403b817f2bdd754350b52c822c99c93ea03625821"
+
+[[files]]
+file = "c/0f87657cf385e656/common_config.toml"
+alias = "config/immersive_paintings/common_config.toml"
+hash = "0f87657cf385e6567119ed4616645056131af35a8d9257f5054c20e5134dee0b"
+
+[[files]]
+file = "fijos/lite/config/inventoryprofilesnext/inventoryprofiles.json"
+alias = "config/inventoryprofilesnext/inventoryprofiles.json"
+hash = "baa0cb1d9a7bb4e8914d1ff4b97bf45ebfc33f8a9a5609bff52779c94b712a63"
+preserve = true
+
+[[files]]
+file = "c/7db0f52b6068154e/takesapillage.json"
+alias = "config/takesapillage.json"
+hash = "7db0f52b6068154e92b7685dd1b3ec2a754bfeb2a523af3eccbc9840dbfe9d6e"
+
+[[files]]
+file = "c/83e0d650511b8a37/tide_server.json"
+alias = "config/tide/tide_server.json"
+hash = "83e0d650511b8a3780c26bf5bc158d0e7378fbb79c4acb247cfefa07ff5dbd89"
+
+[[files]]
+file = "c/bd4bb5d6eb4a05a5/animalhusbandry.pw.toml"
+alias = "mods/AnimalHusbandry-fabric-0.8.0.jar"
+hash = "bd4bb5d6eb4a05a504479a9b5afbb45f5b03d7f7497f9d3efa161fe4e5c068cb"
+metafile = true
+
+[[files]]
+file = "c/a59a33a25933106c/appleskin.pw.toml"
+alias = "mods/appleskin-fabric-mc1.21-3.0.6.jar"
+hash = "a59a33a25933106c7faee20528d14bd305e8efcdf069b2b91b8bee7f3b775a18"
+metafile = true
+
+[[files]]
+file = "c/6d27679c51a23bd7/architectury-api.pw.toml"
+alias = "mods/architectury-13.0.12-fabric.jar"
+hash = "6d27679c51a23bd7ab366c82a9565383a02a6a31b7cc6175458c955ec0d5d513"
+metafile = true
+
+[[files]]
+file = "c/57bbc75128833298/artifacts.pw.toml"
+alias = "mods/artifacts-fabric-13.2.4.jar"
+hash = "57bbc75128833298bb36822567270c6b45094a403e0d6c1d72786c2065b38298"
+metafile = true
+
+[[files]]
+file = "c/fb5deb56a77c8a30/athena-ctm.pw.toml"
+alias = "mods/athena-fabric-1.21.1-4.0.6.jar"
+hash = "fb5deb56a77c8a30f9fbc0c54ba5768bdb6d84c9b94d6de36edfb3076bff94b0"
+metafile = true
+
+[[files]]
+file = "c/a7a6a8396dd38429/better-advancements.pw.toml"
+alias = "mods/BetterAdvancements-Fabric-1.21.1-0.4.3.21.jar"
+hash = "a7a6a8396dd3842912b9483e6dfd0f39d165700e7eab470d4eab2244fc5d624e"
+metafile = true
+
+[[files]]
+file = "c/d22c6b6120c5b0b0/better-archeology.pw.toml"
+alias = "mods/betterarcheology-fabric-1.21.1-1.3.9.jar"
+hash = "d22c6b6120c5b0b090306a4d93d3b0b41304caa49c985cb151355b532dbdf014"
+metafile = true
+
+[[files]]
+file = "c/317563728e2acaea/bosses-of-mass-destruction.pw.toml"
+alias = "mods/BOMD-1.10.2-1.21.1.jar"
+hash = "317563728e2acaea4c35026f85959846861bf0bfa01c65e8d784ee8b2c2512b6"
+metafile = true
+
+[[files]]
+file = "c/0688033cddec3fad/bountiful-fares.pw.toml"
+alias = "mods/bountifulfares-fabric-1.21.1-3.1.2.jar"
+hash = "0688033cddec3fad5234b36b23ace0dcdf48a4f3ad6645af6f5e3f311ac70818"
+metafile = true
+
+[[files]]
+file = "c/2fce3a4343e40d07/brewin-and-chewin.pw.toml"
+alias = "mods/BrewinAndChewin-fabric-4.5.0+1.21.1.jar"
+hash = "2fce3a4343e40d070bdc9840472421fb17343aed3fa0be9a9cb783043edf2b93"
+metafile = true
+
+[[files]]
+file = "c/31958f50da42f1b1/cardinal-components-api.pw.toml"
+alias = "mods/cardinal-components-api-6.1.3.jar"
+hash = "31958f50da42f1b116ce8b34b92eb05773f123543d88a3d25fc6ef0b8aa28538"
+metafile = true
+
+[[files]]
+file = "c/d80a2f884820e8b2/charta-casino.pw.toml"
+alias = "mods/charta_casino-fabric-1.21.1-1.0.1.jar"
+hash = "d80a2f884820e8b2d2638c92d8f824d304cba2bfaf717da71b068ba0c4aebff5"
+metafile = true
+
+[[files]]
+file = "c/f5e218a6f3f1cfbc/charta.pw.toml"
+alias = "mods/charta-fabric-1.21.1-1.2.5.jar"
+hash = "f5e218a6f3f1cfbcdb4f28e208bef925ae11661513a6bb0ffba220ec42587dd6"
+metafile = true
+
+[[files]]
+file = "c/de1af57c3782c664/chipped.pw.toml"
+alias = "mods/chipped-fabric-1.21.1-4.0.2.jar"
+hash = "de1af57c3782c664b94564a11458079b5df753a626f307c8591e663e88a9eab9"
+metafile = true
+
+[[files]]
+file = "c/e5196147e561521c/cicada.pw.toml"
+alias = "mods/cicada-lib-0.14.3+1.21-1.21.1.jar"
+hash = "e5196147e561521c5a3ebaea601191e442d252cc8f0a7be8ba8db136f93c44fe"
+metafile = true
+
+[[files]]
+file = "c/f437ad8e3c406b8f/cloth-config.pw.toml"
+alias = "mods/cloth-config-15.0.166-fabric.jar"
+hash = "f437ad8e3c406b8fe5cbb3a923dc5819154182a2f9dffbea427f08151d24c903"
+metafile = true
+
+[[files]]
+file = "c/bbfe0afc4ff7a7f5/clutterbestiary.pw.toml"
+alias = "mods/clutterbestiary-1.2.3-fabric-1.21.1.jar"
+hash = "bbfe0afc4ff7a7f55baa6dc5a7b99f6274bcbfa285b696659aa64fd86427527b"
+metafile = true
+
+[[files]]
+file = "c/4f97764f3cb4c74f/continuity.pw.toml"
+alias = "mods/continuity-3.0.0+1.21.jar"
+hash = "4f97764f3cb4c74f84afbe32cf8a1d2cefecda129c0f1441906562dcb8f2b8cb"
+metafile = true
+
+[[files]]
+file = "c/fd9452b7c5923a38/creeper-overhaul.pw.toml"
+alias = "mods/CreeperOverhaul-fabric-1.21.1-4.0.6.jar"
+hash = "fd9452b7c5923a38e62803abeef9fcfc69dc87273362a8947be60f28c06908f7"
+metafile = true
+
+[[files]]
+file = "c/f3d6aa19313b8a4e/critters-and-companions.pw.toml"
+alias = "mods/crittersandcompanions-fabric-1.21.1-2.7.1.jar"
+hash = "f3d6aa19313b8a4e2e887c6c787615102cfb210a182fcc8c2959cae4be37a52b"
+metafile = true
+
+[[files]]
+file = "c/9bd365e4e4b242a3/data-anchor.pw.toml"
+alias = "mods/Data_Anchor-fabric-1.21.1-2.0.0.18.jar"
+hash = "9bd365e4e4b242a3738387f5388d95b5f34c0cc71ad7bd4c48cd7b101520ce6d"
+metafile = true
+
+[[files]]
+file = "c/b9f6859cf2d8e972/drink-beer-refill.pw.toml"
+alias = "mods/drinkbeer-refill-1.21.1-fabric-1.4.3+fabric.jar"
+hash = "b9f6859cf2d8e9722881c584ca8b36b4eedea5f78e018732fc4b9798aac98705"
+metafile = true
+
+[[files]]
+file = "c/582070fa54fe1743/dynamic-fps.pw.toml"
+alias = "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar"
+hash = "582070fa54fe1743a837c0351eee7ea4a79080e647d5438656d372ae9433b272"
+metafile = true
+
+[[files]]
+file = "c/bfc939958a6d23a4/emi.pw.toml"
+alias = "mods/emi-1.1.24+1.21.1+fabric.jar"
+hash = "bfc939958a6d23a40f8c706cc1b895c6be3de1972dfd958a3b40406d0b34fef7"
+metafile = true
+
+[[files]]
+file = "c/ccc48b5613035e0a/emi_loot-0.7.10+1.21+fabric-hh.jar"
+alias = "mods/emi_loot-0.7.10+1.21+fabric-hh.jar"
+hash = "ccc48b5613035e0a65a7f7eb80a017e6ba8ae3139749c795b68a4c61fa179805"
+
+[[files]]
+file = "c/78616952a07e7a09/entityculling.pw.toml"
+alias = "mods/entityculling-fabric-1.12.3-mc1.21.1.jar"
+hash = "78616952a07e7a09c80301e2780018183655a248d0a06a51efa75f546c25d16f"
+metafile = true
+
+[[files]]
+file = "c/4da6ab7303814e7e/envelope.pw.toml"
+alias = "mods/envelope-fabric-1.21.1-0.8.2.jar"
+hash = "4da6ab7303814e7e38385712e8c5621dabe94c00953fe26d46db5feccc952c0e"
+metafile = true
+
+[[files]]
+file = "c/51c9d76fdf7449fa/epic-knights-shields-armor-and-weapons.pw.toml"
+alias = "mods/epic-knights-1.21.1-fabric-10.16.jar"
+hash = "51c9d76fdf7449fa712f97901fe8357b73c5b3f1cd3cd992e13f881fe3ba73ac"
+metafile = true
+
+[[files]]
+file = "c/d6955c2645f9c422/esposas-fabric-1.21.1-1.0.0.jar"
+alias = "mods/esposas-fabric-1.21.1-1.0.0.jar"
+hash = "d6955c2645f9c422cbf3ba35595403bb373eea605630443f7c9562c5395ed81a"
+
+[[files]]
+file = "c/053ca8382935d785/exposure.pw.toml"
+alias = "mods/exposure-fabric-1.21.1-1.9.21.jar"
+hash = "053ca8382935d78511c0744dd273ba21a4da3543f022160af63329abccf6acd8"
+metafile = true
+
+[[files]]
+file = "c/e7b940c730b5e1c7/fabric-api.pw.toml"
+alias = "mods/fabric-api-0.116.19+1.21.1.jar"
+hash = "e7b940c730b5e1c7164b7b2b1784351ddae7ec8208e0cf6ebecc99f1d2d2bd7a"
+metafile = true
+
+[[files]]
+file = "c/902930d43f421dd4/fabric-language-kotlin.pw.toml"
+alias = "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar"
+hash = "902930d43f421dd4abc148afa6766f1ca76a1df960953532be37a9b8c1c2cea7"
+metafile = true
+
+[[files]]
+file = "c/15af5e4c70ae3a7e/farmers-delight-refabricated.pw.toml"
+alias = "mods/FarmersDelight-1.21.1-3.3.6+refabricated.jar"
+hash = "15af5e4c70ae3a7e4f3423ee687e44c7ec93b5bcbb4a9ea2614876b0aca9bb0a"
+metafile = true
+
+[[files]]
+file = "c/8a9d179bd7a26fdb/ferrite-core.pw.toml"
+alias = "mods/ferritecore-7.0.3-fabric.jar"
+hash = "8a9d179bd7a26fdb0418ca0abfa0ecb2fd6fec10723357f46888489464450886"
+metafile = true
+
+[[files]]
+file = "c/97a520de3ecba7d4/findme.pw.toml"
+alias = "mods/findme-3.3.5-fabric.jar"
+hash = "97a520de3ecba7d448bfb031eb42b67262bac6c2762a413257592cfe8100f90d"
+metafile = true
+
+[[files]]
+file = "c/ec06d028a376dff6/forge-config-api-port.pw.toml"
+alias = "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar"
+hash = "ec06d028a376dff67287fb837023d97a9c56911bacbfb7b8257dfacc3fac0279"
+metafile = true
+
+[[files]]
+file = "c/ed3be2fc4fdf1fb5/fzzy-config.pw.toml"
+alias = "mods/fzzy_config-0.7.7+1.21.jar"
+hash = "ed3be2fc4fdf1fb5108b44f5942388d3ef9f8d19f3ffa9185ddea3e8f1d2d865"
+metafile = true
+
+[[files]]
+file = "c/19891274bc7ba15a/gaceta-fabric-1.21.1-0.5.0.jar"
+alias = "mods/gaceta-fabric-1.21.1-0.5.0.jar"
+hash = "19891274bc7ba15a0438408c1506cfe8d70ef4443e398bbe937a8a59d301e03d"
+
+[[files]]
+file = "c/42e720cfd4c94662/galosphere.pw.toml"
+alias = "mods/Galosphere-1.21.1-1.5.4-Fabric.jar"
+hash = "42e720cfd4c9466204230fc407f19e7faff796020fa512929f6459adc195a0d1"
+metafile = true
+
+[[files]]
+file = "c/ea81ce4992e532c0/geckolib.pw.toml"
+alias = "mods/geckolib-fabric-1.21.1-4.9.6.jar"
+hash = "ea81ce4992e532c06624acd193811eb1131350a03bc3c2d728ae1e00af5c4b24"
+metafile = true
+
+[[files]]
+file = "c/66b2524896832297/grounded.pw.toml"
+alias = "mods/grounded-fabric-1.21.1-0.2.0.jar"
+hash = "66b2524896832297c2f6f8c18e3a0284806ad192c8659c673508a4775cf78075"
+metafile = true
+
+[[files]]
+file = "c/c21d4619d7031dea/handcrafted.pw.toml"
+alias = "mods/handcrafted-fabric-1.21.1-4.0.3.jar"
+hash = "c21d4619d7031dea5b710ef54c406f7923453eae07cae4b52cbacfb085f91b94"
+metafile = true
+
+[[files]]
+file = "c/8c277a118b5eac14/hexalia.pw.toml"
+alias = "mods/hexalia-fabric-1.3.9.jar"
+hash = "8c277a118b5eac148876ecf60bf1dbabe8faec431092c5f1fbd3364f7eba60d6"
+metafile = true
+
+[[files]]
+file = "c/8c9d827e073d41c1/hh-naturalist-pose-fix-1.0.0.jar"
+alias = "mods/hh-naturalist-pose-fix-1.0.0.jar"
+hash = "8c9d827e073d41c18f588cb4012d711d1cb8c438148664ac6701d0408f1f9694"
+
+[[files]]
+file = "c/01cd0da3bd1e72f3/icys-better-horses.pw.toml"
+alias = "mods/icys-better-horses-2.5.0-modrinth-fab-1.21.1.jar"
+hash = "01cd0da3bd1e72f3ebec44ecad970305dc05edb198bbefb2bc22d0a17fe5cd08"
+metafile = true
+
+[[files]]
+file = "c/9a98d8e1a0e8453f/immediatelyfast.pw.toml"
+alias = "mods/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar"
+hash = "9a98d8e1a0e8453f43fa01b8c0c0de6b93058b4784c9c2f54f0fbda9588da682"
+metafile = true
+
+[[files]]
+file = "c/45906b0c13659dff/immersive-aircraft.pw.toml"
+alias = "mods/immersive_aircraft-fabric-1.8.0+1.21.1.jar"
+hash = "45906b0c13659dffb5b48e70501f1fe6370d8197992a1855a16b8a365fec264f"
+metafile = true
+
+[[files]]
+file = "c/8e4c5c0c997c8aff/immersive-paintings.pw.toml"
+alias = "mods/immersive_paintings-fabric-1.21.1-0.8.3.jar"
+hash = "8e4c5c0c997c8aff55ce6a74485087d6aea319bebead8ce04b35152b6090025f"
+metafile = true
+
+[[files]]
+file = "c/e7820822a31d29cf/inventory-profiles-next.pw.toml"
+alias = "mods/InventoryProfilesNext-fabric-1.21.1-2.2.6.jar"
+hash = "e7820822a31d29cf5227b19046d7e84e73b7ae3e689c96e5fbdf1f8073b6f9ad"
+metafile = true
+
+[[files]]
+file = "c/9a555886e116af0b/it-takes-a-pillage-continuation.pw.toml"
+alias = "mods/takesapillage-fabric-1.0.13+mc1.21.1.jar"
+hash = "9a555886e116af0ba9c03c6764b9d0c2f613e185dd8cb302971664cf4b79e1b9"
+metafile = true
+
+[[files]]
+file = "c/bee3f5f878db635b/jade.pw.toml"
+alias = "mods/Jade-1.21.1-Fabric-15.11.1.jar"
+hash = "bee3f5f878db635bf3ca92310963c5ac3508e921e87da7f6412cb40511d90bd6"
+metafile = true
+
+[[files]]
+file = "c/87761c7546a40d43/lambdynamiclights.pw.toml"
+alias = "mods/lambdynamiclights-4.8.12+1.21.1.jar"
+hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
+metafile = true
+
+[[files]]
+file = "c/78eafe609d6474ac/libipn.pw.toml"
+alias = "mods/libIPN-fabric-1.21.1-6.6.3.jar"
+hash = "78eafe609d6474acab89104fe0f47d15c00348974c1d4d9b95599ee20a213dbe"
+metafile = true
+
+[[files]]
+file = "c/a9d4e75c3989ae28/lithium.pw.toml"
+alias = "mods/lithium-fabric-0.15.4+mc1.21.1.jar"
+hash = "a9d4e75c3989ae28ca6e5b4f9edd76c098ccab0c097e6f165d88df1a1c8c804c"
+metafile = true
+
+[[files]]
+file = "c/98bf313c8d44c2e2/lootr.pw.toml"
+alias = "mods/lootr-fabric-1.21.1-1.11.38.128.jar"
+hash = "98bf313c8d44c2e2cff8254a796d939754965eb0d1edeb2755ba3db96f8fe77a"
+metafile = true
+
+[[files]]
+file = "c/f8be61dfa3c9d47e/mc-copper-hopper.pw.toml"
+alias = "mods/copperhopper-0.10.0+1.21.1.jar"
+hash = "f8be61dfa3c9d47eb3ed5b6a52f97a41c9a7ea732dc56b042a23c2c4440796d0"
+metafile = true
+
+[[files]]
+file = "c/a307a86cca4f605c/midnightlib.pw.toml"
+alias = "mods/midnightlib-fabric-1.10.1+1.21.1.jar"
+hash = "a307a86cca4f605c8bd5067832787e8fd860806d3dbb463d42c77cc4787abe10"
+metafile = true
+
+[[files]]
+file = "c/7dd0decf35cae004/modernfix.pw.toml"
+alias = "mods/modernfix-fabric-5.25.1+mc1.21.1.jar"
+hash = "7dd0decf35cae00480f5344297f378fb60e18f5938a32a143ac801e7c522456e"
+metafile = true
+
+[[files]]
+file = "c/62f164a7b7c87314/modmenu.pw.toml"
+alias = "mods/modmenu-11.0.5.jar"
+hash = "62f164a7b7c8731436389dc1855862d1eb1fa73fd76407b0fb8d129b7b6f00a9"
+metafile = true
+
+[[files]]
+file = "c/9f34762422384cd1/modonomicon.pw.toml"
+alias = "mods/modonomicon-1.21.1-fabric-1.124.1.jar"
+hash = "9f34762422384cd1c7057387699599921d5ad2cb8b2843a1211e34b9d71cb905"
+metafile = true
+
+[[files]]
+file = "c/e87da29f7cacb686/monobank.pw.toml"
+alias = "mods/monobank-fabric-1.21.1-1.2.0.jar"
+hash = "e87da29f7cacb686e6b637c5e7a8602ee92898ecc8abcf2c9f4c8a16314c2336"
+metafile = true
+
+[[files]]
+file = "c/fccf23ec1449553e/moonlight.pw.toml"
+alias = "mods/moonlight-1.21.1-3.9.9-fabric.jar"
+hash = "fccf23ec1449553e74086a7fad60d4e7949a968e13cdcb8a11d55c41b7d9da6c"
+metafile = true
+
+[[files]]
+file = "c/7fc969e77edc3b0b/mouse-tweaks.pw.toml"
+alias = "mods/MouseTweaks-fabric-mc1.21-2.26.jar"
+hash = "7fc969e77edc3b0b9946b42070fd858349a74555f0cf9648907241af8a3a2d25"
+metafile = true
+
+[[files]]
+file = "c/f8d2091ad51bdec1/naturalist.pw.toml"
+alias = "mods/naturalist-2.1.1-fabric-1.21.1.jar"
+hash = "f8d2091ad51bdec1046d7e110f62b7f0944a6ea488ecd0a3267a881c04a478a3"
+metafile = true
+
+[[files]]
+file = "c/4f41455aac6eb08b/natures-compass.pw.toml"
+alias = "mods/NaturesCompass-1.21.1-2.6.0-fabric.jar"
+hash = "4f41455aac6eb08ba4b4aefe4c6537bfd88a6d37545b394b03f5f6ab96f5cbad"
+metafile = true
+
+[[files]]
+file = "c/c799aa41485976e8/nexuslib.pw.toml"
+alias = "mods/nexuslib-fabric-1.21.1-1.2.3.jar"
+hash = "c799aa41485976e8a16d14bc2ce1c231c20c23525d559372983b645c88361be6"
+metafile = true
+
+[[files]]
+file = "c/50123c09c4693cf8/owo-lib.pw.toml"
+alias = "mods/owo-lib-0.13.0-alpha.15.1+1.21.jar"
+hash = "50123c09c4693cf847ac3420fcef7cdb94ba57096b9dbb9f13deabedc8d9f62e"
+metafile = true
+
+[[files]]
+file = "c/98650596ce9016a6/padrino-fabric-1.21.1-1.0.0.jar"
+alias = "mods/padrino-fabric-1.21.1-1.0.0.jar"
+hash = "98650596ce9016a6c1bb27aab89237e951268d15049b94681572a0f619d7a13e"
+
+[[files]]
+file = "c/3742ac4cd5cc2757/patchouli.pw.toml"
+alias = "mods/Patchouli-1.21.1-93-FABRIC.jar"
+hash = "3742ac4cd5cc27572027ecea1f5c5ee5158417b6510e90aa4b7ee5d7d5644194"
+metafile = true
+
+[[files]]
+file = "c/2b8ac8de79c5561e/placeholder-api.pw.toml"
+alias = "mods/placeholder-api-2.4.2+1.21.jar"
+hash = "2b8ac8de79c5561e98265a274dd19081f0de540b1cb5cd3c2151f31a9402ee13"
+metafile = true
+
+[[files]]
+file = "c/35a02526da2f3059/polymorph.pw.toml"
+alias = "mods/polymorph-fabric-1.2.0+1.21.1.jar"
+hash = "35a02526da2f3059fc4c9f5fd1493925c7677220fe99511c6634b410712a0408"
+metafile = true
+
+[[files]]
+file = "c/c026f242ea2c7149/resourceful-config.pw.toml"
+alias = "mods/resourcefulconfig-fabric-1.21-3.0.11.jar"
+hash = "c026f242ea2c7149d06e840bc301a2bee12ee3c58c518db63388d3cc59b19f4d"
+metafile = true
+
+[[files]]
+file = "c/3d0eaeb995d77462/resourceful-lib.pw.toml"
+alias = "mods/resourcefullib-fabric-1.21-3.0.12.jar"
+hash = "3d0eaeb995d77462173934ca647d2bd0e32ff0b8276e7962d6ce217060a99173"
+metafile = true
+
+[[files]]
+file = "c/d1bf12e2f5be9326/rpg-dialogue.pw.toml"
+alias = "mods/rpg_dialogue-fabric-1.21.1-1.1.4.jar"
+hash = "d1bf12e2f5be9326ba72a88e8db52e338a494ec6fea7bcde2293df27618947d7"
+metafile = true
+
+[[files]]
+file = "c/432146576ce26693/rpg-errands.pw.toml"
+alias = "mods/rpg_errands-fabric-1.21.1-1.0.3.jar"
+hash = "432146576ce26693c587c0b3641635f2ee2c6aeb5f6cddd738a15d384edd054f"
+metafile = true
+
+[[files]]
+file = "c/2ed4f293f24d052e/rpg-villagers.pw.toml"
+alias = "mods/rpg_villagers-fabric-1.21.1-1.3.3.jar"
+hash = "2ed4f293f24d052ec340c0332c44dc8feea73837e4c16bc9b516c18bd0dba2e3"
+metafile = true
+
+[[files]]
+file = "c/26a06bacc278a654/show-me-your-skin.pw.toml"
+alias = "mods/show-me-your-skin-1.11.3+1.21.jar"
+hash = "26a06bacc278a6541cdf6a1301210167031cf2398fa3467df7e5b87092afe37f"
+metafile = true
+
+[[files]]
+file = "c/ca7db5a105b56c7f/shulkerboxtooltip.pw.toml"
+alias = "mods/shulkerboxtooltip-fabric-5.1.9+1.21.1.jar"
+hash = "ca7db5a105b56c7fbd1f0325c4398e1330fde5b651a200ba357752bf35051e40"
+metafile = true
+
+[[files]]
+file = "c/210336fbea97a5c3/shutter-up.pw.toml"
+alias = "mods/shutterup-fabric-1.21.1-2.0.0.jar"
+hash = "210336fbea97a5c3ce0ea75472a6339c61fa90a6938961e4c28ff9d578bf8e2d"
+metafile = true
+
+[[files]]
+file = "c/b397b1eccc73fed8/simple-voice-chat.pw.toml"
+alias = "mods/voicechat-fabric-1.21.1-2.6.28.jar"
+hash = "b397b1eccc73fed86fbd4eff8d6adef7645b8c1ae6b247091b1f35404608f545"
+metafile = true
+
+[[files]]
+file = "c/c9f0f6b8761e1cfa/simply-swords.pw.toml"
+alias = "mods/simplyswords-fabric-1.70.2-1.21.1.jar"
+hash = "c9f0f6b8761e1cfa30c25bfb7d69647aeb27c62e1a53ecf101c91a177241edf8"
+metafile = true
+
+[[files]]
+file = "c/d4eaed0606b96f46/simply-tents.pw.toml"
+alias = "mods/simplytents-6.5-1.21.1.fabric.jar"
+hash = "d4eaed0606b96f4661b0510b294c4a44b402da9d9b17bc610ccd685db4a0f09f"
+metafile = true
+
+[[files]]
+file = "c/e2319f2f3adf72a8/simply-tooltips.pw.toml"
+alias = "mods/SimplyTooltips-fabric-0.1.5.jar"
+hash = "e2319f2f3adf72a80c5af8f7eea1986424478d31e0970707f17701d397faaa1f"
+metafile = true
+
+[[files]]
+file = "c/02feeac8fa86ef01/small-ships.pw.toml"
+alias = "mods/smallships-fabric-1.21.1-2.0.2-fabric-1.21.1.jar"
+hash = "02feeac8fa86ef01b9ff0cfb78e4522f2e51339ee2cd2b20e495e9fc65d6bf5a"
+metafile = true
+
+[[files]]
+file = "c/4d96854edd65d5ce/sodium.pw.toml"
+alias = "mods/sodium-fabric-0.8.15+mc1.21.1.jar"
+hash = "4d96854edd65d5ce63304a3e04126be17a08a9c0c7de603eda3914524aa24164"
+metafile = true
+
+[[files]]
+file = "c/b4fb8d16d0e1161c/sooty-chimneys.pw.toml"
+alias = "mods/sootychimneys-fabric-1.3.5.jar"
+hash = "b4fb8d16d0e1161c3a45e66550972208f0230bfdc1f4c2c3c3386d845894ee13"
+metafile = true
+
+[[files]]
+file = "c/ed793e9fb0f8064a/supplementaries.pw.toml"
+alias = "mods/supplementaries-1.21.1-4.1.9-fabric.jar"
+hash = "ed793e9fb0f8064a41e64d50a52cb9666b320cd7768c807ec6fe052412658b92"
+metafile = true
+
+[[files]]
+file = "c/8851e1703d810e40/taberna-fabric-1.21.1-0.7.2.jar"
+alias = "mods/taberna-fabric-1.21.1-0.7.2.jar"
+hash = "8851e1703d810e40d943dfe967fd6db182f8c0f397c9f3e99572b558cc44cba4"
+
+[[files]]
+file = "c/0c58bb567f567676/tide.pw.toml"
+alias = "mods/tide-fabric-1.21.1-2.1.1.jar"
+hash = "0c58bb567f567676491551265f8eeca17fd6c02126dee5067fe2dc0ec66b7ab1"
+metafile = true
+
+[[files]]
+file = "c/dbc6e93b2abf38eb/travelersbackpack.pw.toml"
+alias = "mods/travelersbackpack-fabric-1.21.1-10.1.41.jar"
+hash = "dbc6e93b2abf38ebbb321ebbac57e034d62a4fb1293a23a801c01234dc547520"
+metafile = true
+
+[[files]]
+file = "c/d1f396f6b4cbad9b/trinkets.pw.toml"
+alias = "mods/trinkets-3.10.0.jar"
+hash = "d1f396f6b4cbad9b2f4e07463ee937ae767999bcecddfaf572bb9b4b3a2fcf4e"
+metafile = true
+
+[[files]]
+file = "c/37fa7827b042fb5f/tumbabosques-fabric-1.21.1-1.0.0.jar"
+alias = "mods/tumbabosques-fabric-1.21.1-1.0.0.jar"
+hash = "37fa7827b042fb5f746e0b99a77c967e843d5764e2020bad151ad48cc956140a"
+
+[[files]]
+file = "c/9dcd6eba6605eae3/variants-and-ventures.pw.toml"
+alias = "mods/variantsandventures-fabric-1.0.31+mc1.21.1.jar"
+hash = "9dcd6eba6605eae300f6b2d91e5f3a372c8a01c4471a1113470b292c3102cbf5"
+metafile = true
+
+[[files]]
+file = "c/9b5de71a9efb4cb8/via-romana.pw.toml"
+alias = "mods/via_romana-3.0.2+1.21.1-fabric.jar"
+hash = "9b5de71a9efb4cb80ac604571e7a7c76e97b4a389bcb6039ef9d2302795de62a"
+metafile = true
+
+[[files]]
+file = "c/013723db5925d338/vinurl.pw.toml"
+alias = "mods/vinurl-2.6.0+mc1.21.1.jar"
+hash = "013723db5925d338cf5f9807420e206d8e7dea72d6074393f907fdb6ef77582c"
+metafile = true
+
+[[files]]
+file = "c/025a196ab76de372/waterframes.pw.toml"
+alias = "mods/waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.2.jar"
+hash = "025a196ab76de372344da7ff44a609a58583038ed75c71e37d840cfc671af430"
+metafile = true
+
+[[files]]
+file = "c/19d60abf72f00720/watermedia-binaries.pw.toml"
+alias = "mods/watermedia_binaries-3.0.4.jar"
+hash = "19d60abf72f00720fea47bf86b787e4f5a586fbd161793f1a9dd993d6243892f"
+metafile = true
+
+[[files]]
+file = "c/b9b478884d88d6d7/watermedia.pw.toml"
+alias = "mods/watermedia-3.0.4.jar"
+hash = "b9b478884d88d6d7b3075352e1be08346bdb4006733207e5b2bde598ac5cd432"
+metafile = true
+
+[[files]]
+file = "c/25d77bb50e59fc77/xaeros-minimap.pw.toml"
+alias = "mods/xaerominimap-fabric-1.21.1-26.6.0.jar"
+hash = "25d77bb50e59fc77453331092501f6f336ffeff6e0fe3fba7336be6115a09761"
+metafile = true
+
+[[files]]
+file = "c/aef0da568a2f3f8e/xaeros-world-map.pw.toml"
+alias = "mods/xaeroworldmap-fabric-1.21.1-1.47.0.jar"
+hash = "aef0da568a2f3f8e496842f924b928bb1271ca0f20c75f3c31297798c92f92ea"
+metafile = true
+
+[[files]]
+file = "c/2ab187a31adbb396/yacl.pw.toml"
+alias = "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar"
+hash = "2ab187a31adbb396080cfd4b567cf22be203255228999c36eb6060e693b9b5fd"
+metafile = true
+
+[[files]]
+file = "c/ae1a35d4cb90e382/yigd.pw.toml"
+alias = "mods/youre-in-grave-danger-fabric-2.4.18.jar"
+hash = "ae1a35d4cb90e3825109a7ae511716f1fed6c3da12d536e6fd481b706440801c"
+metafile = true
+
+[[files]]
+file = "c/7b6c181a9d7df464/HH-1.21.1-resources.zip"
+alias = "resourcepacks/HH-1.21.1-resources.zip"
+hash = "7b6c181a9d7df464bf1990a68dd64b317e5cae19420f620edee5ee85cefa25a3"
+
+[[files]]
+file = "c/2609ce85c088d3c8/nobushleaves.pw.toml"
+alias = "resourcepacks/Nobushleaves.zip"
+hash = "2609ce85c088d3c857eaabe212bddec0f0445138f02ca266827524076bea01d9"
+metafile = true
+
+[[files]]
+file = "c/a2a255862beca52c/stay_true_1.21.pw.toml"
+alias = "resourcepacks/Stay_True_1.21.zip"
+hash = "a2a255862beca52cc1764017320db57c883e9b1690475d861df35b33356a3fca"
+metafile = true
+
+[[files]]
+file = "fijos/lite/config/lambdynlights.toml"
+alias = "config/lambdynlights.toml"
+hash = "4a5dc2150ed6fae133feb5d7cf94cb402cb6a29a0724e2813b9f8ee89434e623"
+preserve = true
+
+[[files]]
+file = "fijos/lite/options.txt"
+alias = "options.txt"
+hash = "f3f79b81e14d435e1b191bc37870be5ce8c627edb4eb14c73d52642501583f47"
+preserve = true

@@ -1,0 +1,13 @@
+name = "Epic Knights: Shields Armor and Weapons"
+filename = "epic-knights-1.21.1-fabric-10.16.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/L6jvzao4/versions/dLYqLDl7/epic-knights-1.21.1-fabric-10.16.jar"
+hash-format = "sha512"
+hash = "1c37a91bc9e5682485147649e8712f35797b8d997e173c331dcbef30bf7ca882b52c73e1713094ba10e7a0aa1417dcd3cff270fa7bc38d4fe58f57dbf34ccd65"
+
+[update]
+[update.modrinth]
+mod-id = "L6jvzao4"
+version = "dLYqLDl7"

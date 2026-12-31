@@ -1,0 +1,13 @@
+name = "Shutter Up!"
+filename = "shutterup-fabric-1.21.1-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xaH4PQRj/versions/7SyuBG1W/shutterup-fabric-1.21.1-2.0.0.jar"
+hash-format = "sha512"
+hash = "13504c5bf05f4ba6cfea4a214da443c6c3cde9e64712e22f750a8ae92e25466886ce9fa7593bfb3836f99eac878be45965659dbeda7b8c0008f901507027356f"
+
+[update]
+[update.modrinth]
+mod-id = "xaH4PQRj"
+version = "7SyuBG1W"

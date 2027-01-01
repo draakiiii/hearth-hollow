@@ -1,11 +1,11 @@
 name = "Hearth & Hollow Lite"
-version = "1.2.15"
+version = "1.2.16"
 pack-format = "packwiz:1.1.0"
 
 [index]
-file = "indice-lite-7a55a6cbc53ef11c.toml"
+file = "indice-lite-6feec40ccada64df.toml"
 hash-format = "sha256"
-hash = "7a55a6cbc53ef11c2a3137115177bb6ed9e79b4b558dfbb39416231e6a182fd7"
+hash = "6feec40ccada64dfb0e71b70d088fffa53b1278e2f391d17b3f439f82c26c759"
 
 [versions]
 fabric = "0.20.1"

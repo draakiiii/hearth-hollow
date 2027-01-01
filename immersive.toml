@@ -1,11 +1,11 @@
 name = "Hearth & Hollow Immersive"
-version = "1.2.13"
+version = "1.2.14"
 pack-format = "packwiz:1.1.0"
 
 [index]
-file = "indice-immersive-e54d5abea1a0a90d.toml"
+file = "indice-immersive-e92d9e5f5a25a281.toml"
 hash-format = "sha256"
-hash = "e54d5abea1a0a90d56bad1ceddece5b3f3180bd2a3fa024174be8c2d770844bf"
+hash = "e92d9e5f5a25a281ffe20113cfd77366da31e04bb502296c56e12e2fb39f1e9a"
 
 [versions]
 fabric = "0.20.1"
